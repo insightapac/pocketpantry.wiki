@@ -11,3 +11,13 @@ The idea is that the Pocket Pantry creates a virtual pantry of all of your consu
 ## Why reduce food waste?
 
 By reducing food waste in the households, we can together help tackle a 10 Billion Dollar yearly problem to the Australian economy alone. Food waste not only hits each of our pockets, but also creates a significant burden on our landfills and releases harmful greenhouse emissions.
+
+## How to get started with this project
+
+This project is made out of:
+* Ionic based Mobile Application, built for iOS and Android using Cordova
+* Customer Identity and Access Management (CIAM) module based on Azure B2C Service
+* Micro-services based services layer with Microsoft Azure API Management and Azure Kubernetes Services (AKS)
+* Event Grid based data bus to an Azure DataBricks based Structured Streaming Ingestion
+* Azure DataBricks based Raw to Enriched Data Transformation process
+* 
