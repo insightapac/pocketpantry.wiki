@@ -1,2 +1,2 @@
-#Welcome to OzHarvest Pocket Pantry# 
+# Welcome to OzHarvest Pocket Pantry
 
