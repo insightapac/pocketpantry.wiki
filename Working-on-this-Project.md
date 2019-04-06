@@ -1,4 +1,9 @@
-# Definition of Done - Checklist
+# Getting started on this project
+
+# Setting up your work space
+
+# Definition of Done - Checklist before committing a story
+
 1. All assumptions of story  met and “to do’s” are completed
 1. Design is reviewed/agreed
 1. Unit tests, Code Metrics adhered to and passed
