@@ -38,7 +38,12 @@ Simple key value pair of product categories.
 Metrics of pantry item.
 
 ## Product
-* 
+Master reference data of a single product. It is classified with a product category and a product parent. 
+
+#### Storage Location
+Defines a list of locations in which the product can be stored. It storage instructions relative to the storage location. 
+Say an apple can either be stored at room temperature which only has a shelf life of 5 days before it goes bad. 
+However if its stored in the fridge it can possibly stay fresh 4 times longer than if left at room temperature.  
 
 ##### Sample Json
 ```json
