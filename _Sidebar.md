@@ -3,7 +3,7 @@
 
  [Project Overview](Project Overview)	
 
- [Project Architecture](Features)	
+ [Project Architecture](Architecture)	
 
 # Features
 
