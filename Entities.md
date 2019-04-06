@@ -44,6 +44,7 @@ Master reference data of a single product. It is classified with a product categ
 Defines a list of locations in which the product can be stored. It storage instructions relative to the storage location. 
 Say an apple can either be stored at room temperature which only has a shelf life of 5 days before it goes bad. 
 However if its stored in the fridge it can possibly stay fresh 4 times longer than if left at room temperature.  
+The average shelf life is a high level estimate for the product and more intelligent figures can be refined at the product placement in a pantry. See Pantry Item entity.
 
 ##### Sample Json
 ```json
