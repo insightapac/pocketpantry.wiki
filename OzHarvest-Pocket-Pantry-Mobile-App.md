@@ -12,6 +12,8 @@
 4. Run "npm install -g ionic
 5. Run "ionic serve"
 
+You are now setup to start editing. Read Ionic starter documentation and make sure you live in [Ionic V3 Documentation](https://ionicframework.com/docs/v3/).
+
 # Pages
 
 # Components
