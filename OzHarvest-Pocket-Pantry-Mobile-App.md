@@ -16,6 +16,14 @@ You are now setup to start editing. Read Ionic starter documentation and make su
 
 # Pages
 
+## Login
+## Signup
+## Home
+## Shop
+## Pantry
+## Rewards
+## Settings
+
 # Components
 
 # Plugins
