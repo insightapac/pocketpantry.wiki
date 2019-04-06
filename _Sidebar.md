@@ -11,7 +11,7 @@
 
  [API Interfaces](API-Interfaces)	 
 
- [Entities](Entites)
+ [Entities](Entities)
 
  [Microservices](Microservices)
 
