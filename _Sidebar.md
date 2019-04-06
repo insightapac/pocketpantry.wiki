@@ -11,6 +11,8 @@
 
  [API Interfaces](API-Interfaces)	 
 
+ [Entities](Entites)
+
  [Microservices](Microservices)
 
  [Stream Ingestion](Stream-Ingestion)	 
