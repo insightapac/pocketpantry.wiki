@@ -121,7 +121,7 @@ Such scenarios for storing a banana would differ between NSW and QLD, between wi
 
 ```json
 {
-	"_id" : ObjectId("5ca7f918d59b290e00e35fec"),
+	"_id" : "5ca7f918d59b290e00e35fec",
 	"object_type" : "pantry_item",
 	"pantry_id" : "1e68dbd79aac4b31af0d81ad18107621",
 	"postcode" : 2100,
