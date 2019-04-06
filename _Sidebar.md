@@ -7,7 +7,7 @@
 
  [Mobile Application](OzHarvest-Pocket-Pantry-Mobile-App)	
 
- [Identity and Access](Customer-Identity-and-Access-Management)
+ [Identity and Access Management](Customer-Identity-and-Access-Management)
 
  [API Interfaces](API-Interfaces)	 
 
