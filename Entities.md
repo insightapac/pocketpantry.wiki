@@ -4,7 +4,7 @@ Parent object which contains both reference lists for app to query and populate 
 ##### Sample Json
 ```json
 {
-	"_id" : ObjectId("5ca7e6dd8f678e0f504c6e48"),
+	"_id" : "5ca7e6dd8f678e0f504c6e48",
 	"object_type" : "reference_lists",
 	"categories" : [
 		{
@@ -48,7 +48,7 @@ However if its stored in the fridge it can possibly stay fresh 4 times longer th
 ##### Sample Json
 ```json
 {
-	"_id" : ObjectId("5ca7ee758f678e0f504c6e49"),
+	"_id" : "5ca7ee758f678e0f504c6e49",
 	"product_id" : "7411d2fdcf4648d694af9130ea11562f",
 	"object_type" : "product",
 	"product_name" : "Granny Smith Apple",
