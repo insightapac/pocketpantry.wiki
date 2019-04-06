@@ -1,1 +1,5 @@
-# Entities
+## Reference Data
+
+## Product
+
+## Pantry Item
