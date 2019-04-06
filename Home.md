@@ -2,7 +2,7 @@
 
 OzHarvest Pocket Pantry is an Open Source project created under MIT license, originally started by Insight Enterprises Pty Ltd (Australia). 
 
-** Did you know that 1/3rd of world's food is wasted? **
+**Did you know that 1/3rd of world's food is wasted?**
 
 Wasting food, wastes everything:
 * Water
