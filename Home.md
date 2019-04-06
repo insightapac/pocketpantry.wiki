@@ -12,11 +12,11 @@ Wasting food, wastes everything:
 * Money
 * Love
 
-Fight food waste at home by getting into good food saving habits when you look, buy, store and cook.
+Fight food waste at home by getting into good food saving habits when you **look, buy, store and cook**.
 
 ## About Pocket Pantry
 
-Pocket Pantry aims to helps you reduce food waste and save money, by applying the OzHarvest "Look, Buy, Store, Cook" methodology to how you shop, store and cook food.
+Pocket Pantry aims to helps you reduce food waste and save money, by applying the OzHarvest **"Look, Buy, Store, Cook"** methodology to how you shop, store and cook food.
 
 The idea is that the Pocket Pantry creates a virtual pantry of all of your consumables, both perishable and non-perishable, manages shopping lists and knows when your perishable items are about to expire and alerts you to consume or share them. 
 
